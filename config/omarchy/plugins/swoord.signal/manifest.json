@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "swoord.signal",
+  "name": "Signal",
+  "version": "1.0.0",
+  "author": "swoord",
+  "description": "Now playing and playback controls for the Arasaka bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "category": "Media", "allowMultiple": false }
+}

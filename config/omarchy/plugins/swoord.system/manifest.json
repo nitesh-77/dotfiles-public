@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "swoord.system",
+  "name": "System",
+  "version": "1.0.0",
+  "description": "Memory gauge and hardware diagnostics",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "System",
+    "description": "Memory gauge and hardware diagnostics",
+    "category": "System",
+    "allowMultiple": false
+  }
+}

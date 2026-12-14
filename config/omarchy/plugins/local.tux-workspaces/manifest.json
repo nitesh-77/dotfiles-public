@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "local.tux-workspaces",
+  "name": "Tux and workspaces",
+  "version": "1.0.0",
+  "author": "Local",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "WorkspaceStrip.qml" },
+  "barWidget": {
+    "category": "Compositor",
+    "allowMultiple": false
+  }
+}

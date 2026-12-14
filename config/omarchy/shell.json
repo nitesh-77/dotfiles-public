@@ -1,0 +1,79 @@
+{
+  "bar": {
+    "centerAnchor": "swoord.clock",
+    "id": "swoord.bar",
+    "layout": {
+      "center": [
+        {
+          "id": "swoord.signal"
+        },
+        {
+          "format": "dddd h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "swoord.clock",
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "left": [
+        {
+          "id": "local.tux-workspaces"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.indicators",
+          "items": [
+            "ScreenRecording"
+          ]
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "swoord.system"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.indicators",
+          "items": [
+            "Dnd",
+            "StayAwake",
+            "NightLight",
+            "Reminder",
+            "Dictation"
+          ],
+          "alwaysShow": true
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "swoord.power",
+          "showPercentage": true
+        }
+      ]
+    },
+    "position": "top",
+    "transparent": true
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [],
+  "version": 1
+}

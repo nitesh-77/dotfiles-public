@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "swoord.bar",
+  "name": "Swoord Bar",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Omarchy status bar with the Arasaka workspace group pinned",
+  "kinds": [
+    "bar"
+  ],
+  "entryPoints": {
+    "bar": "Bar.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.bar"
+  }
+}
